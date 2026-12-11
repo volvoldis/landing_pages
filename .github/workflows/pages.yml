@@ -22,7 +22,6 @@ jobs:
       - name: Assemble site from */dist
         run: |
           mkdir -p _site
-          cp index.html _site/
           for dir in */dist; do
             slug="${dir%/dist}"
             mkdir -p "_site/$slug"
